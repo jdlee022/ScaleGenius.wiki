@@ -50,12 +50,14 @@ none :)
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
+
 Navigation Controller -> Collection View (displaying fretboard) -> Table View (settings)
 * View Controllers
   * [list all view controllers you will need]
 See above
 * Other Classes
   * [list any other classes you will need]
+
 3 custom cell classes: keyCell, scaleCell, tuningCell
 
 #### Data models
@@ -88,14 +90,16 @@ _finishing a usable build_
 
 #### Week 3
 * [goals for the week]
+
 Extra stuff to add:
-Hide certain buttons corresponding to scale/key using arrays
-add intervals to the button
-highlight the root note
-display only selected intervals of scale
+1. Hide certain buttons corresponding to scale/key using arrays
+2. add intervals to the button
+3. highlight the root note
+4. display only selected intervals of scale
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
+
 continue working on adding extra features
 
 #### Week 5

@@ -91,7 +91,7 @@ _finishing a usable build_
 #### Week 3
 * [goals for the week]
 
-Extra stuff to add:
+5. Extra stuff to add:
 1. Hide certain buttons corresponding to scale/key using arrays
 2. add intervals to the button
 3. highlight the root note

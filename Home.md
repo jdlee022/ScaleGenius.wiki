@@ -41,20 +41,22 @@ Users will first select their desired display settings for the fretboard and the
 * [list the different screens used in the app]
 home screen - displays fretboard and notes corresponding to chosen settings
 settings screen - may refer to other screens for selecting scales and tuning
-help screen - explanation
+help screen - explanation, other references such as the circle of fifths
 
 #### External services
 * [list which APIs or external services will your app use?]
-none
+none :)
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
-
+Navigation Controller -> Collection View (displaying fretboard) -> Table View (settings)
 * View Controllers
   * [list all view controllers you will need]
+See above
 * Other Classes
   * [list any other classes you will need]
+3 custom cell classes: keyCell, scaleCell, tuningCell
 
 #### Data models
 * [list all Parse data models your app will need]
@@ -70,30 +72,36 @@ none
 #### Week 1
 _planing your app_
 * [goals for the week]
-1. Get scroll view working with fretboard, set up settings view controller
-    - figure out what buttons and selectors would be optimal
-2. Set up IBOutlets to help build the necessary arrays
-3. Set up buttons to hold Strings corresponding to arrays (save room for intervals)
-4. Hide certain buttons corresponding to scale/key using arrays
-5. add intervals to the button
-6. highlight the root note
+1. Set up view controllers
+2. set up required pickerviews in Settings tableviewcontroller
+3. save settings with NSUserDefault
+4. Build array of notes to be displayed on the fretboard using Setting values
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-1. add more scales
-2. create Help View Controller
+1. Set up collection view to display fretboard as background image
+2. Arrange icon postions on fretboard
+3. Display notes corresponding to string tuning
+4. Display only scale notes
+5. create Help View Controller
 
 #### Week 3
 * [goals for the week]
-7. display only selected intervals of scale
+Extra stuff to add:
+Hide certain buttons corresponding to scale/key using arrays
+add intervals to the button
+highlight the root note
+display only selected intervals of scale
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
+continue working on adding extra features
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
+polish UI
 
 #### Week 6
 _submitting to the App Store_
